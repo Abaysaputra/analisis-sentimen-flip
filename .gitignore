@@ -1,0 +1,5 @@
+# Ignore model files and other large artifacts
+*.h5
+*.hdf5
+*.pkl
+*.joblib
